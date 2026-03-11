@@ -1,16 +1,12 @@
 # myapp
 
-A new Flutter project.
+## Mi Prompt a la AI
+Lenguaje Dart Flutter, nivel principiante, crear una aplicación de menú de cafetería con un AppBar café oscuro que tenga un botón de regreso a la izquierda del título 'MENÚ'. En el cuerpo de la aplicación, usar una columna principal con scroll y dentro de esa columna insertar tres filas: la primera fila con dos tarjetas, la segunda fila con dos tarjetas y la tercera fila con una sola tarjeta centrada. Cada tarjeta debe ser un widget reutilizable que tenga una columna interna con una imagen de la red arriba y un texto en negrita abajo. Las tarjetas deben tener esquinas redondeadas, una sombra suave y un color café clarito. Proporciona el código correspondiente en un solo archivo de forma sencilla.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+## Mi Diseño
+![alt text](<IAMoviles UII  Act 2 Tarjetas en columnas (11 mar 2026 a la(s) 11_13 a.m.).jpg>)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Imagenes
+![alt text](image.png)
+![alt text](image-1.png)
